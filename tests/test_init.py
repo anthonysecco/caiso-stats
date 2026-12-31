@@ -8,7 +8,7 @@ from homeassistant.config_entries import ConfigEntryState
 from homeassistant.const import STATE_UNAVAILABLE
 from homeassistant.core import HomeAssistant
 from homeassistant.helpers import entity_registry as er
-from pytest_homeassistant_custom_component.common import MockConfigEntry
+from pytest_homeassistant.common import MockConfigEntry
 
 from custom_components.caiso_stats.api import CaisoError, parse_day_intensity
 from custom_components.caiso_stats.const import CAISO_TZ, DEFAULT_OPTIONS, DOMAIN, NET_DEMAND_URL, STATS_URL
